@@ -1,0 +1,13 @@
+Source_Node;Destination_Node;Distance_KM
+Gebze_HQ;Sakarya;70
+Gebze_HQ;Eskisehir;200
+Sakarya;Ankara;240
+Sakarya;Eskisehir;130
+Eskisehir;Konya;330
+Eskisehir;Ankara;230
+Ankara;Aksaray;220
+Ankara;Konya;260
+Konya;Nigde;240
+Aksaray;Nigde;120
+Aksaray;Adana_Depot;260
+Nigde;Adana_Depot;180

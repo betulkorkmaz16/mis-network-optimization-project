@@ -1,0 +1,5 @@
+--- Logistics Route Optimization Results ---
+Optimal Route from Gebze_HQ to Adana_Depot:
+Gebze_HQ -> Sakarya -> Ankara -> Aksaray -> Adana_Depot
+
+Total Minimum Distance: 790 KM
